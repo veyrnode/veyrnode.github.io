@@ -94,10 +94,10 @@ h1 span { color: #7691ff; }
 .mascot {
   position: absolute;
   z-index: 1;
-  right: -.18rem;
-  bottom: .55rem;
-  width: 43%;
-  max-width: 13.1rem;
+  right: .28rem;
+  bottom: .2rem;
+  width: min(51%, calc(100% - 10.25rem));
+  max-width: 16rem;
   aspect-ratio: 1;
   filter: drop-shadow(0 .55rem .8rem #070e4caa);
 }
@@ -204,7 +204,7 @@ a:focus-visible { outline: 2px solid #b1c6ff; outline-offset: 3px; }
   .page { width: calc(100% - 1.25rem); }
   .identity { min-height: 13.6rem; padding-inline: 1.12rem; }
   .feature { padding-inline: 1rem; }
-  .mascot { width: 40%; bottom: 1.2rem; }
+  .mascot { width: min(46%, calc(100% - 9.5rem)); bottom: .85rem; }
 }
 @media (max-width: 295px) {
   .mascot { opacity: .42; }
