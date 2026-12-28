@@ -119,6 +119,7 @@ h1 span { color: #7691ff; }
 .feature-label span span { padding-inline: .12em; color: #9ab0ff; }
 .feature h2 { margin: .48rem 0 .3rem; font-size: clamp(2.1rem, 9.2vw, 3.25rem); letter-spacing: -.062em; line-height: 1; }
 .feature p { margin: 0 0 1.08rem; max-width: min(66%, 17.5rem); font-size: 1rem; line-height: 1.36; color: #d3ddff; }
+.feature-actions { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; }
 .download {
   display: inline-flex;
   min-height: 2.88rem;
@@ -133,6 +134,21 @@ h1 span { color: #7691ff; }
   line-height: 1.24;
   box-shadow: 0 .42rem 1.35rem #050b3c70;
 }
+.star-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  min-height: 2.75rem;
+  padding: .5rem .76rem;
+  border: 1px solid #aebeff42;
+  border-radius: .68rem;
+  background: #080e304d;
+  color: #dce5ff;
+  font-size: .83rem;
+  font-weight: 650;
+  line-height: 1.24;
+}
+.star-link svg { flex: none; width: .96rem; height: .96rem; color: #aebfff; }
 a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
 a:focus-visible { outline: 2px solid #b1c6ff; outline-offset: 3px; }
 .download:focus-visible { outline-color: #b6d2ff; }
@@ -177,12 +193,13 @@ a:focus-visible { outline: 2px solid #b1c6ff; outline-offset: 3px; }
   flex: none;
 }
 .socials { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .62rem; }
-.download, .link { transition: background-color .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
+.download, .star-link, .link { transition: background-color .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease; }
 @media (hover: hover) {
   .link:hover { transform: translateY(-2px); border-color: #788ffc8e; box-shadow: 0 .55rem 1.2rem #02050a7a; }
   .download:hover { background: #dce5ff; transform: translateY(-2px); }
+  .star-link:hover { background: #b7c7ff21; border-color: #9cb3ff92; transform: translateY(-2px); }
 }
-.download:active, .link:active { transform: translateY(1px) scale(.987); }
+.download:active, .star-link:active, .link:active { transform: translateY(1px) scale(.987); }
 @media (max-width: 360px) {
   .page { width: calc(100% - 1.25rem); }
   .identity { min-height: 13.6rem; padding-inline: 1.12rem; }
